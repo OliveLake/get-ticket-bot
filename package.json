@@ -1,0 +1,24 @@
+{
+  "name": "get-ticket-bot",
+  "version": "0.1.0",
+  "description": "Taiwan concert ticket assistant (legal semi-automation).",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js",
+    "test:dry": "node src/index.js --dry-run"
+  },
+  "keywords": [
+    "tickets",
+    "playwright",
+    "taiwan",
+    "concert"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.53.0"
+  }
+}
